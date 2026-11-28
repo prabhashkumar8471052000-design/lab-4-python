@@ -1,0 +1,53 @@
+--- FPL19 Sample 1 ---
+Input:
+6
+10 20 30 40 50 60
+
+Output:
+Maximum: 60
+Minimum: 10
+Mean: 35.00
+Elements at odd indices (1, 3, 5, ...): [20 40 60]
+Array after adding 5: [15 25 35 45 55 65]
+
+--- FPL19 Sample 2 (Negative & Zero) ---
+Input:
+5
+-10 0 15 -5 20
+
+Output:
+Maximum: 20
+Minimum: -10
+Mean: 4.00
+Elements at odd indices (1, 3, 5, ...): [ 0 -5]
+Array after adding 5: [-5  5 20  0 25]
+
+--- FPL19 Sample 3 ---
+Input:
+2
+7 4
+
+Output:
+Maximum: 7
+Minimum: 4
+Mean: 5.50
+Elements at odd indices (1, 3, 5, ...):
+Array after adding 5: [12  9]
+
+--- FPL20 Sample ---
+Input:
+5
+Rohan 85 80
+Ananya 92 70
+Kabir 85 90
+Meera 78 75
+Aarav 55 88
+
+Output:
+Eligible Students:
+ Name  Marks  Attendance
+Kabir   85.0        90.0
+Rohan   85.0        80.0
+Meera   78.0        75.0
+
+Total Eligible Count: 3
